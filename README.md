@@ -28,7 +28,7 @@ The template uses `MONGO_URI=mongodb://localhost:27017/` for commands running on
 docker compose up --build
 ```
 
-Compose maps the web app to `http://localhost:5000`. Use `docker compose down` to stop the services.
+Compose maps the web app to `http://localhost:5001`. Use `docker compose down` to stop the services.
 
 ### Load sample sessions
 
