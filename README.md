@@ -1,5 +1,6 @@
 [![Lint checks](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/lint.yml)
 [![ml client ci](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/ml-client.yml/badge.svg?branch=main)](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/ml-client.yml)
+[![web app ci](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/webapp.yml/badge.svg?branch=main)](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/webapp.yml)
 
 <!-- Add the web app and ML client build and test badges when their workflows are available. -->
 
