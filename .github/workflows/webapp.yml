@@ -29,5 +29,5 @@ jobs:
         run: pipenv run pylint *.py
       - name: run tests with coverage
         run: pipenv run python -m pytest --cov-fail-under=80
-      - name: build worker image
-        run: docker build -t ml-client:ci .
+      - name: build web app image
+        run: docker build -t web-app:ci .
