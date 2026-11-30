@@ -1,8 +1,6 @@
 [![Lint checks](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/lint.yml/badge.svg?branch=main)](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/lint.yml)
 [![ml client ci](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/ml-client.yml/badge.svg?branch=main)](https://github.com/software-students-fall2026/containerized-app-exercise-pythonists/actions/workflows/ml-client.yml)
 
-<!-- Add the web app and ML client build and test badges when their workflows are available. -->
-
 # Filler Word Coach
 
 Filler Word Coach helps you practice speaking. Record a short talk in your browser to see your transcript, how often you use filler words like "um" and "uh," how fast you speak, and where you pause. The dashboard is designed to track how your filler rate and speaking pace change across sessions.
@@ -24,8 +22,6 @@ On Windows PowerShell, use `Copy-Item env.example .env`.
 The template uses `MONGO_URI=mongodb://localhost:27017/` for commands running on your machine. Compose connects its app containers to `mongodb` on the internal network. `MONGO_DB_NAME` sets the database for the ML worker and seed script and defaults to `filler_word_coach`.
 
 ### Start the full app
-
-The full stack is still being integrated. The planned startup command runs from the repository root.
 
 ```sh
 docker compose up --build
